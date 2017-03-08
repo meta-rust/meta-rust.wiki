@@ -29,5 +29,5 @@ Rust versions will be supported in a fashion to make it easy to upgrade Yocto re
 | Yocto Release | Legacy | Stable |
 | ------------- | ------ | ------ |
 | krogoth       | 1.10.0 | 1.12.1 |
-| morty         | 1.12.1 | 1.14.0 |
-| pyro          | 1.14.0 | ?????? |
+| morty         | 1.12.1 | 1.15.1 |
+| pyro          | 1.15.1 | ?????? |
