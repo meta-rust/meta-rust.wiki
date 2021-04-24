@@ -59,7 +59,7 @@ meta-rust.  By the end of the session participants will have information on
 building a Rust-based application with bitbake.  We will also cover the
 advantages of using Rust and how it compares to other modern programming
 languages.  Participants will be equipped to know where Rust will be most
-effective and what trade-off exist in its use.
+effective and what trade-offs exist in its use.
 
 The ideal audience is anyone who is curious about the Rust programming
 language, or new languages in general, with some familiarity of the Yocto
